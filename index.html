@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-i18n="meta.title">Orbitalweb — Studio SaaS, apps mobiles, automatisation & CRM sur mesure</title>
+<meta name="description" data-i18n="meta.desc" content="Orbitalweb conçoit et développe des applications SaaS, des apps mobiles, des automatisations et des CRM sur mesure. Cadrage en 90 minutes, première version en 14 jours.">
+<meta name="theme-color" content="#F2F2EE">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='5' fill='%23FF5A1F'/><ellipse cx='16' cy='16' rx='14' ry='7' fill='none' stroke='%230B1020' stroke-width='2' transform='rotate(-20 16 16)'/></svg>">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Martian+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<a class="skip" href="#main" data-i18n="a11y.skip">Aller au contenu</a>
+
+<!-- ══ NAV ══ -->
+<header class="nav" id="nav">
+  <div class="nav__pill">
+    <a class="brand" href="#top" aria-label="Orbitalweb, accueil">
+      <span class="brand__mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40" fill="none"><ellipse cx="20" cy="20" rx="17.5" ry="8.5" transform="rotate(-22 20 20)" stroke="currentColor" stroke-width="2"/><circle cx="20" cy="20" r="6" fill="var(--ignition)"/></svg>
+      </span>
+      <span class="brand__word">Orbital<em>web</em></span>
+    </a>
+
+    <nav class="nav__links" aria-label="Navigation principale">
+      <a href="#services" data-i18n="nav.services">Services</a>
+      <a href="#methode" data-i18n="nav.method">Méthode</a>
+      <a href="#travaux" data-i18n="nav.work">Réalisations</a>
+      <a href="#avis" data-i18n="nav.avis">Avis</a>
+      <a href="#faq" data-i18n="nav.faq">FAQ</a>
+    </nav>
+
+    <div class="nav__end">
+      <div class="lang" role="group" aria-label="Langue / Language / Idioma">
+        <button type="button" class="lang__btn is-on" data-lang="fr">FR</button>
+        <button type="button" class="lang__btn" data-lang="es">ES</button>
+        <button type="button" class="lang__btn" data-lang="en">EN</button>
+      </div>
+      <a class="btn btn--ignite nav__cta" href="#contact">
+        <span data-i18n="cta.call">Réserver un appel</span>
+        <svg class="btn__arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13L13 3M13 3H5.5M13 3v7.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu">
+        <span></span><span></span>
+      </button>
+    </div>
+    <div class="nav__progress" aria-hidden="true"><i></i></div>
+  </div>
+</header>
+
+<!-- ══ MOBILE MENU ══ -->
+<div class="menu" id="menu" hidden>
+  <nav class="menu__inner" aria-label="Navigation mobile">
+    <a href="#services"><em>01</em><span data-i18n="nav.services">Services</span></a>
+    <a href="#methode"><em>02</em><span data-i18n="nav.method">Méthode</span></a>
+    <a href="#travaux"><em>03</em><span data-i18n="nav.work">Réalisations</span></a>
+    <a href="#avis"><em>04</em><span data-i18n="nav.avis">Avis</span></a>
+    <a href="#faq"><em>05</em><span data-i18n="nav.faq">FAQ</span></a>
+    <a class="btn btn--ignite menu__cta" href="#contact" data-i18n="cta.call">Réserver un appel</a>
+  </nav>
+</div>
+
+<main id="main">
+<span id="top"></span>
+
+<!-- ══ HERO ══ -->
+<section class="hero" id="stage">
+  <div class="hero__bg" aria-hidden="true">
+    <div class="orbit" data-tilt="-9"></div>
+    <div class="orbit orbit--in" data-tilt="12"></div>
+    <i class="marker"></i>
+  </div>
+
+  <div class="hero__inner">
+    <p class="eyebrow eyebrow--badge">
+      <i class="pulse" aria-hidden="true"></i>
+      <span data-i18n="hero.eyebrow">Studio produit — Honduras &amp; à distance</span>
+    </p>
+
+    <h1 class="hero__h1">
+      <span data-i18n="hero.h1a">On met votre produit</span>
+      <span class="hero__h1b"><span data-i18n="hero.h1b">en orbite.</span></span>
+    </h1>
+
+    <p class="hero__sub" data-i18n="hero.sub">Orbitalweb conçoit et développe des applications SaaS, des apps mobiles, des CRM sur mesure et des automatisations. Vous décrivez le problème, on livre le logiciel qui le règle.</p>
+
+    <div class="hero__actions">
+      <a class="btn btn--ignite btn--lg" href="#contact">
+        <span data-i18n="cta.call">Réserver un appel</span>
+        <svg class="btn__arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13L13 3M13 3H5.5M13 3v7.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+      <a class="btn btn--ghost btn--lg" href="#travaux" data-i18n="cta.work">Voir nos réalisations</a>
+    </div>
+
+    <ul class="proofs">
+      <li data-i18n="hero.p1">Première version en 14 jours</li>
+      <li data-i18n="hero.p2">Prix fixe, annoncé au cadrage</li>
+      <li data-i18n="hero.p3">Le code vous appartient</li>
+    </ul>
+
+    <figure class="shot">
+      <img src="assets/img/hero-app.svg" width="1200" height="720" alt="Un tableau de bord sur mesure et son application mobile : indicateurs, courbe d'activité et dossiers à valider.">
+    </figure>
+  </div>
+</section>
+
+<!-- ══ SERVICES ══ -->
+<section class="section" id="services">
+  <div class="wrap">
+    <header class="head">
+      <p class="eyebrow"><span data-i18n="services.eyebrow">Ce qu'on construit</span></p>
+      <h2 class="h2" data-i18n="services.title">Quatre façons de faire tourner votre entreprise sans friction.</h2>
+      <p class="head__sub" data-i18n="services.sub">On ne vend pas des heures. On livre des logiciels qui font une chose précise, très bien.</p>
+    </header>
+
+    <div class="cards">
+      <article class="card card--lg">
+        <div class="card__top">
+          <span class="card__tag" data-i18n="services.c1.tag">Plateformes</span>
+          <span class="card__idx" aria-hidden="true">01</span>
+        </div>
+        <h3 class="card__h" data-i18n="services.c1.h">Applications SaaS</h3>
+        <p class="card__p" data-i18n="services.c1.p">Des plateformes web multi-comptes : rôles et permissions, abonnements, facturation, tableaux de bord, API. On gère l'infrastructure, les sauvegardes et la mise en production.</p>
+        <ul class="chips">
+          <li data-i18n="services.c1.k1">Espaces client</li>
+          <li data-i18n="services.c1.k2">Abonnements Stripe</li>
+          <li data-i18n="services.c1.k3">Tableaux de bord</li>
+          <li data-i18n="services.c1.k4">API &amp; webhooks</li>
+        </ul>
+        <div class="card__art card__art--saas" aria-hidden="true">
+          <div class="mock">
+            <div class="mock__bar"><i></i><i></i><i></i></div>
+            <div class="mock__body">
+              <div class="mock__side"><u></u><u></u><u></u><u></u></div>
+              <div class="mock__main">
+                <div class="mock__kpis"><b></b><b></b><b></b></div>
+                <div class="mock__chart"><s style="--h:34%"></s><s style="--h:58%"></s><s style="--h:41%"></s><s style="--h:76%"></s><s style="--h:63%"></s><s style="--h:92%"></s><s style="--h:70%"></s></div>
+                <div class="mock__rows">
+                  <p><u style="--w:38%"></u><u style="--w:14%"></u></p>
+                  <p><u style="--w:52%"></u><u style="--w:11%"></u></p>
+                  <p><u style="--w:29%"></u><u style="--w:17%"></u></p>
+                  <p><u style="--w:44%"></u><u style="--w:12%"></u></p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card__top">
+          <span class="card__tag" data-i18n="services.c2.tag">iOS &amp; Android</span>
+          <span class="card__idx" aria-hidden="true">02</span>
+        </div>
+        <h3 class="card__h" data-i18n="services.c2.h">Applications mobiles</h3>
+        <p class="card__p" data-i18n="services.c2.p">Une seule base de code pour les deux stores. Notifications, paiements, mode hors ligne, et on s'occupe de la publication.</p>
+        <div class="card__art card__art--mobile" aria-hidden="true">
+          <div class="phone"><div class="phone__notch"></div><div class="phone__screen"><u></u><u></u><u class="w"></u><b></b></div></div>
+          <div class="phone phone--back"></div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card__top">
+          <span class="card__tag" data-i18n="services.c3.tag">Sans code perdu</span>
+          <span class="card__idx" aria-hidden="true">03</span>
+        </div>
+        <h3 class="card__h" data-i18n="services.c3.h">Automatisation</h3>
+        <p class="card__p" data-i18n="services.c3.p">On relie vos outils et on supprime la double saisie. Devis, relances, rapports, synchronisation : ça tourne la nuit pendant que vous dormez.</p>
+        <div class="card__art card__art--flow" aria-hidden="true">
+          <div class="flow"><span>Formulaire</span><i></i><span>CRM</span><i></i><span>Facture</span></div>
+        </div>
+      </article>
+
+      <article class="card card--wide">
+        <div class="card__top">
+          <span class="card__tag" data-i18n="services.c4.tag">Sur mesure</span>
+          <span class="card__idx" aria-hidden="true">04</span>
+        </div>
+        <div class="card__cols">
+          <div>
+            <h3 class="card__h" data-i18n="services.c4.h">CRM &amp; outils métier</h3>
+            <p class="card__p" data-i18n="services.c4.p">Un CRM qui suit votre façon de vendre, au lieu de vous imposer la sienne. Pipeline, relances automatiques, import de l'existant, droits par équipe — et zéro licence par utilisateur à payer chaque mois.</p>
+          </div>
+          <ul class="chips chips--lg">
+            <li data-i18n="services.c4.k1">Migration des données</li>
+            <li data-i18n="services.c4.k2">Relances automatiques</li>
+            <li data-i18n="services.c4.k3">Droits par équipe</li>
+            <li data-i18n="services.c4.k4">Formation incluse</li>
+          </ul>
+        </div>
+        <div class="card__art card__art--board">
+          <img src="assets/img/crm-board.svg" alt="Tableau de pipeline d'un CRM sur mesure : colonnes contact, proposition, négociation et gagné." loading="lazy" width="560" height="250">
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ══ METHOD ══ -->
+<section class="section section--dark" id="methode">
+  <div class="wrap">
+    <header class="head head--center">
+      <p class="eyebrow"><span data-i18n="method.eyebrow">Plan de vol</span></p>
+      <h2 class="h2" data-i18n="method.title">De l'idée à la mise en production, en cinq phases.</h2>
+      <p class="head__sub" data-i18n="method.sub">Chaque phase se termine par quelque chose que vous pouvez ouvrir, cliquer et valider. Jamais par un rapport.</p>
+    </header>
+
+    <ol class="phases">
+      <li class="phase">
+        <div class="phase__meta"><span class="phase__no">PHASE 01</span><span class="phase__when" data-i18n="method.p1.when">Semaine 1</span></div>
+        <h3 class="phase__h" data-i18n="method.p1.h">Cadrage</h3>
+        <p class="phase__p" data-i18n="method.p1.p">Un atelier de 90 minutes avec vous. On repart avec le périmètre, les écrans clés, la date de livraison et un prix fixe.</p>
+        <p class="phase__out"><span data-i18n="method.out">Vous repartez avec</span> : <b data-i18n="method.p1.out">un devis chiffré et un plan daté</b></p>
+      </li>
+      <li class="phase">
+        <div class="phase__meta"><span class="phase__no">PHASE 02</span><span class="phase__when" data-i18n="method.p2.when">Semaine 2</span></div>
+        <h3 class="phase__h" data-i18n="method.p2.h">Design</h3>
+        <p class="phase__p" data-i18n="method.p2.p">Chaque écran est maquetté et cliquable. Vous testez le parcours avant qu'une seule ligne de code soit écrite.</p>
+        <p class="phase__out"><span data-i18n="method.out">Vous repartez avec</span> : <b data-i18n="method.p2.out">une maquette navigable</b></p>
+      </li>
+      <li class="phase">
+        <div class="phase__meta"><span class="phase__no">PHASE 03</span><span class="phase__when" data-i18n="method.p3.when">Semaines 3 à 6</span></div>
+        <h3 class="phase__h" data-i18n="method.p3.h">Développement</h3>
+        <p class="phase__p" data-i18n="method.p3.p">On livre par lots chaque semaine, sur une adresse privée. Vous utilisez la vraie application, pas des captures d'écran.</p>
+        <p class="phase__out"><span data-i18n="method.out">Vous repartez avec</span> : <b data-i18n="method.p3.out">une version testable chaque vendredi</b></p>
+      </li>
+      <li class="phase">
+        <div class="phase__meta"><span class="phase__no">PHASE 04</span><span class="phase__when" data-i18n="method.p4.when">Semaine 7</span></div>
+        <h3 class="phase__h" data-i18n="method.p4.h">Lancement</h3>
+        <p class="phase__p" data-i18n="method.p4.p">Mise en production, reprise de vos données existantes, formation de vos équipes et documentation écrite.</p>
+        <p class="phase__out"><span data-i18n="method.out">Vous repartez avec</span> : <b data-i18n="method.p4.out">l'application en ligne et vos équipes formées</b></p>
+      </li>
+      <li class="phase phase--orbit">
+        <div class="phase__meta"><span class="phase__no">PHASE 05</span><span class="phase__when" data-i18n="method.p5.when">Ensuite</span></div>
+        <h3 class="phase__h" data-i18n="method.p5.h">En orbite</h3>
+        <p class="phase__p" data-i18n="method.p5.p">Supervision, correctifs et évolutions. On reste joignable, et vos identifiants restent les vôtres.</p>
+        <p class="phase__out"><span data-i18n="method.out">Vous repartez avec</span> : <b data-i18n="method.p5.out">un contact direct, pas un formulaire de support</b></p>
+      </li>
+    </ol>
+
+    <div class="telemetry">
+      <div class="tele"><b class="tele__n" data-count="48">48</b><span data-i18n="tele.1">projets livrés</span></div>
+      <div class="tele"><b class="tele__n" data-count="14">14</b><span data-i18n="tele.2">jours jusqu'à la V1</span></div>
+      <div class="tele"><b class="tele__n" data-count="98" data-suffix="%">98%</b><span data-i18n="tele.3">clients reconduits</span></div>
+      <div class="tele"><b class="tele__n" data-count="6">6</b><span data-i18n="tele.4">ans d'expérience</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ WORK ══ -->
+<section class="section" id="travaux">
+  <div class="wrap">
+    <header class="head">
+      <p class="eyebrow"><span data-i18n="work.eyebrow">Réalisations</span></p>
+      <h2 class="h2" data-i18n="work.title">Des logiciels en production, pas des concepts.</h2>
+    </header>
+
+    <div class="works">
+      <article class="work">
+        <div class="work__art work__art--a"><img src="assets/img/work-routes.svg" alt="Écran de planification de tournées : carte, itinéraire et liste des chauffeurs." loading="lazy" width="800" height="500"></div>
+        <div class="work__info">
+          <h3 data-i18n="work.w1.h">Plateforme de tournées</h3>
+          <p data-i18n="work.w1.p">Un SaaS de planification pour une société de logistique : 40 chauffeurs, itinéraires optimisés, preuve de livraison sur mobile.</p>
+          <ul class="work__tags"><li data-i18n="work.w1.t1">SaaS</li><li data-i18n="work.w1.t2">App mobile</li><li data-i18n="work.w1.t3">9 semaines</li></ul>
+        </div>
+      </article>
+      <article class="work">
+        <div class="work__art work__art--b"><img src="assets/img/work-crm.svg" alt="Pipeline commercial d'un CRM, avec une relance automatique en bas d'écran." loading="lazy" width="800" height="500"></div>
+        <div class="work__info">
+          <h3 data-i18n="work.w2.h">CRM pour cabinet de conseil</h3>
+          <p data-i18n="work.w2.p">Remplacement de trois tableurs partagés par un pipeline unique, avec relances automatiques et facturation liée.</p>
+          <ul class="work__tags"><li data-i18n="work.w2.t1">CRM</li><li data-i18n="work.w2.t2">Automatisation</li><li data-i18n="work.w2.t3">6 semaines</li></ul>
+        </div>
+      </article>
+      <article class="work">
+        <div class="work__art work__art--c"><img src="assets/img/work-health.svg" alt="Application mobile de suivi patient : rappels de traitement et messagerie chiffrée." loading="lazy" width="800" height="500"></div>
+        <div class="work__info">
+          <h3 data-i18n="work.w3.h">Application de suivi patient</h3>
+          <p data-i18n="work.w3.p">Une app iOS et Android pour un réseau de soins : rappels de traitement, messagerie chiffrée, mode hors ligne.</p>
+          <ul class="work__tags"><li data-i18n="work.w3.t1">App mobile</li><li data-i18n="work.w3.t2">Santé</li><li data-i18n="work.w3.t3">11 semaines</li></ul>
+        </div>
+      </article>
+      <article class="work">
+        <div class="work__art work__art--d"><img src="assets/img/work-automation.svg" alt="Schéma d'automatisation : formulaire et tableur en entrée, devis signé et alerte en sortie." loading="lazy" width="800" height="500"></div>
+        <div class="work__info">
+          <h3 data-i18n="work.w4.h">Chaîne de devis automatisée</h3>
+          <p data-i18n="work.w4.p">Du formulaire du site au devis signé sans intervention humaine. 11 heures de saisie économisées par semaine.</p>
+          <ul class="work__tags"><li data-i18n="work.w4.t1">Automatisation</li><li data-i18n="work.w4.t2">Intégrations</li><li data-i18n="work.w4.t3">3 semaines</li></ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ══ TESTIMONIALS ══ -->
+<section class="section" id="avis">
+  <div class="wrap">
+    <header class="head">
+      <p class="eyebrow"><span data-i18n="avis.eyebrow">Retours clients</span></p>
+      <h2 class="h2" data-i18n="avis.title">Ce que disent les gens qui s'en servent tous les jours.</h2>
+    </header>
+  </div>
+
+  <div class="quotes">
+    <div class="quotes__track">
+      <figure class="quote"><blockquote data-i18n="avis.q1">« On avait un cahier des charges de 40 pages que trois prestataires avaient refusé. Ils ont proposé de couper les deux tiers et de livrer le reste en six semaines. Ils avaient raison. »</blockquote><figcaption><b data-i18n="avis.a1">Directeur des opérations</b><span data-i18n="avis.s1">Logistique · 60 salariés</span></figcaption></figure>
+      <figure class="quote"><blockquote data-i18n="avis.q2">« La première version testable est arrivée le douzième jour. On a pu la montrer à des clients avant même d'avoir signé la suite. »</blockquote><figcaption><b data-i18n="avis.a2">Fondatrice</b><span data-i18n="avis.s2">SaaS RH · série A</span></figcaption></figure>
+      <figure class="quote"><blockquote data-i18n="avis.q3">« Notre CRM nous coûtait 900 $ par mois et personne ne l'utilisait. Le leur nous a coûté une fois, et l'équipe commerciale l'a adopté en une semaine. »</blockquote><figcaption><b data-i18n="avis.a3">Directeur commercial</b><span data-i18n="avis.s3">Conseil B2B</span></figcaption></figure>
+      <figure class="quote"><blockquote data-i18n="avis.q4">« Le prix annoncé au cadrage est celui qu'on a payé. C'est la première fois en dix ans. »</blockquote><figcaption><b data-i18n="avis.a4">Directeur général</b><span data-i18n="avis.s4">Industrie · PME familiale</span></figcaption></figure>
+      <figure class="quote"><blockquote data-i18n="avis.q5">« Les automatisations ont supprimé une journée de saisie par semaine. On a réaffecté le poste à la relation client. »</blockquote><figcaption><b data-i18n="avis.a5">Responsable administrative</b><span data-i18n="avis.s5">Bureau d'études</span></figcaption></figure>
+      <figure class="quote" aria-hidden="true"><blockquote data-i18n="avis.q1">« On avait un cahier des charges de 40 pages que trois prestataires avaient refusé. Ils ont proposé de couper les deux tiers et de livrer le reste en six semaines. Ils avaient raison. »</blockquote><figcaption><b data-i18n="avis.a1">Directeur des opérations</b><span data-i18n="avis.s1">Logistique · 60 salariés</span></figcaption></figure>
+      <figure class="quote" aria-hidden="true"><blockquote data-i18n="avis.q2">« La première version testable est arrivée le douzième jour. On a pu la montrer à des clients avant même d'avoir signé la suite. »</blockquote><figcaption><b data-i18n="avis.a2">Fondatrice</b><span data-i18n="avis.s2">SaaS RH · série A</span></figcaption></figure>
+      <figure class="quote" aria-hidden="true"><blockquote data-i18n="avis.q3">« Notre CRM nous coûtait 900 $ par mois et personne ne l'utilisait. Le leur nous a coûté une fois, et l'équipe commerciale l'a adopté en une semaine. »</blockquote><figcaption><b data-i18n="avis.a3">Directeur commercial</b><span data-i18n="avis.s3">Conseil B2B</span></figcaption></figure>
+      <figure class="quote" aria-hidden="true"><blockquote data-i18n="avis.q4">« Le prix annoncé au cadrage est celui qu'on a payé. C'est la première fois en dix ans. »</blockquote><figcaption><b data-i18n="avis.a4">Directeur général</b><span data-i18n="avis.s4">Industrie · PME familiale</span></figcaption></figure>
+      <figure class="quote" aria-hidden="true"><blockquote data-i18n="avis.q5">« Les automatisations ont supprimé une journée de saisie par semaine. On a réaffecté le poste à la relation client. »</blockquote><figcaption><b data-i18n="avis.a5">Responsable administrative</b><span data-i18n="avis.s5">Bureau d'études</span></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FAQ ══ -->
+<section class="section" id="faq">
+  <div class="wrap wrap--narrow">
+    <header class="head">
+      <p class="eyebrow"><span data-i18n="faq.eyebrow">Questions fréquentes</span></p>
+      <h2 class="h2" data-i18n="faq.title">Ce qu'on nous demande avant de signer.</h2>
+    </header>
+
+    <div class="faq">
+      <details class="qa"><summary><span data-i18n="faq.q1">Combien de temps avant d'avoir quelque chose à montrer ?</span></summary><div class="qa__a"><p data-i18n="faq.a1">Une maquette cliquable à la fin de la deuxième semaine, une application réellement utilisable autour du quatorzième jour. Ensuite, une nouvelle version chaque vendredi jusqu'à la mise en production.</p></div></details>
+      <details class="qa"><summary><span data-i18n="faq.q2">Est-ce que le code nous appartient ?</span></summary><div class="qa__a"><p data-i18n="faq.a2">Oui, entièrement, et dès le premier jour. Le dépôt est ouvert sur votre compte, les serveurs sont à votre nom, et vous gardez tout si vous décidez d'arrêter avec nous.</p></div></details>
+      <details class="qa"><summary><span data-i18n="faq.q3">Vous travaillez avec quelles technologies ?</span></summary><div class="qa__a"><p data-i18n="faq.a3">Des outils standards et durables : TypeScript, React et Next.js côté web, React Native pour le mobile, PostgreSQL pour les données. Rien d'exotique que personne d'autre ne saurait reprendre.</p></div></details>
+      <details class="qa"><summary><span data-i18n="faq.q4">Et si notre besoin change en cours de route ?</span></summary><div class="qa__a"><p data-i18n="faq.a4">C'est prévu. Chaque semaine, on peut réordonner ce qui reste à faire. Ce qui ne change pas sans votre accord écrit, c'est le budget : un ajout se chiffre avant d'être commencé.</p></div></details>
+      <details class="qa"><summary><span data-i18n="faq.q5">Est-ce que vous reprenez un projet déjà commencé ?</span></summary><div class="qa__a"><p data-i18n="faq.a5">Souvent. On commence par deux jours d'audit du code existant, avec un rapport écrit et une recommandation honnête — y compris quand elle consiste à repartir de zéro.</p></div></details>
+      <details class="qa"><summary><span data-i18n="faq.q6">Que se passe-t-il après la mise en ligne ?</span></summary><div class="qa__a"><p data-i18n="faq.a6">Le suivi est inclus 30 à 90 jours selon la formule : supervision, correctifs et petits ajustements. Ensuite, soit vous reprenez la main en interne, soit on continue au mois.</p></div></details>
+      <details class="qa"><summary><span data-i18n="faq.q7">Vous travaillez avec des clients à l’étranger ?</span></summary><div class="qa__a"><p data-i18n="faq.a7">Oui. L’équipe est basée au Honduras et travaille à distance : nous accompagnons des clients en Amérique latine, en Amérique du Nord et en Europe, en espagnol, en français et en anglais.</p></div></details>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CONTACT ══ -->
+<section class="section section--dark section--contact" id="contact">
+  <div class="wrap">
+    <div class="contact">
+      <div class="contact__intro">
+        <p class="eyebrow"><span data-i18n="contact.eyebrow">Décollage</span></p>
+        <h2 class="h2" data-i18n="contact.title">Décrivez votre projet. On vous dit si on est les bons.</h2>
+        <p class="contact__lead" data-i18n="contact.lead">Un appel de 30 minutes, sans engagement. Vous repartez avec un avis franc sur la faisabilité, un ordre de grandeur de budget et une date de livraison réaliste — même si la réponse est « ce n'est pas pour nous ».</p>
+
+        <ul class="contact__facts">
+          <li><span data-i18n="contact.f1k">Réponse</span><b data-i18n="contact.f1v">Sous 24 h ouvrées</b></li>
+          <li><span data-i18n="contact.f2k">Écrire</span><b><a href="mailto:contact@orbitalweb.fr">contact@orbitalweb.fr</a></b></li>
+          <li><span data-i18n="contact.f3k">Appeler</span><b><a href="tel:+50400000000">+504 0000 0000</a></b></li>
+          <li><span data-i18n="contact.f4k">Langues</span><b data-i18n="contact.f4v">Espagnol, français, anglais</b></li>
+        </ul>
+      </div>
+
+      <form class="form" id="form" novalidate>
+        <div class="field">
+          <label for="f-name" data-i18n="form.name">Nom</label>
+          <input id="f-name" name="name" type="text" autocomplete="name" required data-i18n-placeholder="form.name.ph" placeholder="Camille Rousseau">
+        </div>
+        <div class="field">
+          <label for="f-email" data-i18n="form.email">Email professionnel</label>
+          <input id="f-email" name="email" type="email" autocomplete="email" required data-i18n-placeholder="form.email.ph" placeholder="camille@entreprise.fr">
+        </div>
+        <div class="field">
+          <label for="f-company" data-i18n="form.company">Société</label>
+          <input id="f-company" name="company" type="text" autocomplete="organization" data-i18n-placeholder="form.company.ph" placeholder="Nom de votre société">
+        </div>
+        <div class="field">
+          <label for="f-type" data-i18n="form.type">Type de projet</label>
+          <select id="f-type" name="type">
+            <option value="saas" data-i18n="form.type.saas">Application SaaS</option>
+            <option value="mobile" data-i18n="form.type.mobile">Application mobile</option>
+            <option value="auto" data-i18n="form.type.auto">Automatisation</option>
+            <option value="crm" data-i18n="form.type.crm">CRM sur mesure</option>
+            <option value="audit" data-i18n="form.type.audit">Reprise d'un projet existant</option>
+            <option value="other" data-i18n="form.type.other">Autre chose</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-budget" data-i18n="form.budget">Budget envisagé</label>
+          <select id="f-budget" name="budget">
+            <option value="lt5" data-i18n="form.budget.1">Moins de 5 000 $</option>
+            <option value="5-15" data-i18n="form.budget.2">5 000 $ – 15 000 $</option>
+            <option value="15-40" data-i18n="form.budget.3">15 000 $ – 40 000 $</option>
+            <option value="gt40" data-i18n="form.budget.4">Plus de 40 000 $</option>
+            <option value="unknown" data-i18n="form.budget.5">Je ne sais pas encore</option>
+          </select>
+        </div>
+        <div class="field field--full">
+          <label for="f-msg" data-i18n="form.msg">Le projet en quelques lignes</label>
+          <textarea id="f-msg" name="message" rows="4" required data-i18n-placeholder="form.msg.ph" placeholder="Ce que vous voulez régler, qui va s'en servir, et pour quand."></textarea>
+        </div>
+        <div class="field field--full form__foot">
+          <button class="btn btn--ignite btn--lg btn--full" type="submit">
+            <span data-i18n="form.send">Envoyer la demande</span>
+            <svg class="btn__arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13L13 3M13 3H5.5M13 3v7.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <p class="form__legal" data-i18n="form.legal">Vos informations servent uniquement à vous répondre. Aucune inscription à une newsletter.</p>
+          <p class="form__status" id="form-status" role="status" aria-live="polite"></p>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ══ FOOTER ══ -->
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__grid">
+      <div class="foot__brand">
+        <a class="brand brand--foot" href="#top">
+          <span class="brand__mark" aria-hidden="true">
+            <svg viewBox="0 0 40 40" fill="none"><ellipse cx="20" cy="20" rx="17.5" ry="8.5" transform="rotate(-22 20 20)" stroke="currentColor" stroke-width="2"/><circle cx="20" cy="20" r="6" fill="var(--ignition)"/></svg>
+          </span>
+          <span class="brand__word">Orbital<em>web</em></span>
+        </a>
+        <p class="foot__tag" data-i18n="foot.tag">Studio produit. On conçoit, on développe et on maintient les logiciels sur mesure des entreprises qui ont mieux à faire que d'attendre.</p>
+      </div>
+
+      <nav class="foot__col" aria-labelledby="fc1">
+        <h3 id="fc1" data-i18n="foot.c1">Services</h3>
+        <a href="#services" data-i18n="sat.saas">SaaS</a>
+        <a href="#services" data-i18n="sat.mobile">App mobile</a>
+        <a href="#services" data-i18n="sat.auto">Automatisation</a>
+        <a href="#services" data-i18n="sat.crm">CRM sur mesure</a>
+      </nav>
+
+      <nav class="foot__col" aria-labelledby="fc2">
+        <h3 id="fc2" data-i18n="foot.c2">Agence</h3>
+        <a href="#methode" data-i18n="nav.method">Méthode</a>
+        <a href="#travaux" data-i18n="nav.work">Réalisations</a>
+        <a href="#avis" data-i18n="nav.avis">Avis</a>
+        <a href="#faq" data-i18n="nav.faq">FAQ</a>
+      </nav>
+
+      <nav class="foot__col" aria-labelledby="fc3">
+        <h3 id="fc3" data-i18n="foot.c3">Contact</h3>
+        <a href="mailto:contact@orbitalweb.fr">contact@orbitalweb.fr</a>
+        <a href="tel:+50400000000">+504 0000 0000</a>
+        <a href="#contact" data-i18n="cta.call">Réserver un appel</a>
+      </nav>
+    </div>
+
+    <div class="foot__bar">
+      <p>© <span id="year">2026</span> Orbitalweb — <span data-i18n="foot.rights">Tous droits réservés</span></p>
+      <div class="foot__legal">
+        <a href="#" data-i18n="foot.l1">Mentions légales</a>
+        <a href="#" data-i18n="foot.l2">Confidentialité</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

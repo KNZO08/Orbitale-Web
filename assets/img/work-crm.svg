@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Pipeline commercial d'un CRM : colonnes de prospects et fiches">
+  <defs>
+    <linearGradient id="cBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FF5A1F"/><stop offset=".85" stop-color="#B8330B"/>
+    </linearGradient>
+    <pattern id="cGrid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <path d="M26 0H0V26" fill="none" stroke="#fff" stroke-opacity=".1" stroke-width="1"/>
+    </pattern>
+    <clipPath id="cWin"><rect x="72" y="96" width="656" height="372" rx="16"/></clipPath>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#cBg)"/>
+  <rect width="800" height="500" fill="url(#cGrid)"/>
+  <ellipse cx="400" cy="250" rx="296" ry="138" fill="none" stroke="#fff" stroke-opacity=".34" transform="rotate(-19 400 250)"/>
+  <circle cx="614" cy="188" r="5" fill="#fff"/><circle cx="614" cy="188" r="10" fill="#fff" fill-opacity=".22"/>
+
+  <rect x="80" y="106" width="656" height="372" rx="16" fill="#7A1F04" fill-opacity=".34"/>
+  <g clip-path="url(#cWin)">
+    <rect x="72" y="96" width="656" height="372" fill="#FBFBF8"/>
+
+    <rect x="72" y="96" width="656" height="44" fill="#fff"/>
+    <circle cx="96" cy="118" r="4.5" fill="#FF5A1F"/><circle cx="112" cy="118" r="4.5" fill="#DFDDD5"/><circle cx="128" cy="118" r="4.5" fill="#DFDDD5"/>
+    <text x="152" y="123" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="700" fill="#0B1020">Pipeline · T3</text>
+    <rect x="596" y="106" width="116" height="24" rx="12" fill="#0B1020"/>
+    <text x="614" y="122" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10" font-weight="600" fill="#fff" letter-spacing=".8">+ AFFAIRE</text>
+    <line x1="72" y1="140" x2="728" y2="140" stroke="#E6E4DC"/>
+
+    <!-- colonnes -->
+    <g font-family="ui-sans-serif, system-ui, sans-serif">
+      <!-- col 1 -->
+      <text x="100" y="172" font-size="10" font-weight="600" fill="#6A6F7E" letter-spacing="1.2">CONTACT · 6</text>
+      <rect x="96" y="184" width="140" height="60" rx="11" fill="#fff" stroke="#E6E4DC"/>
+      <rect x="112" y="200" width="82" height="8" rx="4" fill="#25324F"/>
+      <rect x="112" y="216" width="50" height="7" rx="3.5" fill="#C4C7D0"/>
+      <rect x="176" y="212" width="44" height="16" rx="8" fill="#F1F0EB"/>
+      <rect x="96" y="252" width="140" height="60" rx="11" fill="#fff" stroke="#E6E4DC"/>
+      <rect x="112" y="268" width="66" height="8" rx="4" fill="#25324F"/>
+      <rect x="112" y="284" width="58" height="7" rx="3.5" fill="#C4C7D0"/>
+      <rect x="96" y="320" width="140" height="60" rx="11" fill="#fff" stroke="#E6E4DC"/>
+      <rect x="112" y="336" width="90" height="8" rx="4" fill="#25324F"/>
+      <rect x="112" y="352" width="44" height="7" rx="3.5" fill="#C4C7D0"/>
+
+      <!-- col 2 (active) -->
+      <text x="264" y="172" font-size="10" font-weight="600" fill="#FF5A1F" letter-spacing="1.2">PROPOSITION · 3</text>
+      <rect x="260" y="184" width="140" height="76" rx="11" fill="#FFF1EA" stroke="#FFD2BC"/>
+      <rect x="276" y="200" width="76" height="8" rx="4" fill="#0B1020"/>
+      <rect x="276" y="216" width="54" height="7" rx="3.5" fill="#D3A392"/>
+      <rect x="276" y="234" width="60" height="18" rx="9" fill="#FF5A1F"/>
+      <text x="286" y="247" font-size="9" font-weight="700" fill="#fff">$14 200</text>
+      <rect x="260" y="268" width="140" height="60" rx="11" fill="#fff" stroke="#E6E4DC"/>
+      <rect x="276" y="284" width="88" height="8" rx="4" fill="#25324F"/>
+      <rect x="276" y="300" width="40" height="7" rx="3.5" fill="#C4C7D0"/>
+
+      <!-- col 3 -->
+      <text x="428" y="172" font-size="10" font-weight="600" fill="#6A6F7E" letter-spacing="1.2">NÉGOCIATION · 2</text>
+      <rect x="424" y="184" width="140" height="60" rx="11" fill="#fff" stroke="#E6E4DC"/>
+      <rect x="440" y="200" width="70" height="8" rx="4" fill="#25324F"/>
+      <rect x="440" y="216" width="62" height="7" rx="3.5" fill="#C4C7D0"/>
+      <rect x="424" y="252" width="140" height="60" rx="11" fill="#fff" stroke="#E6E4DC"/>
+      <rect x="440" y="268" width="86" height="8" rx="4" fill="#25324F"/>
+      <rect x="440" y="284" width="36" height="7" rx="3.5" fill="#C4C7D0"/>
+
+      <!-- col 4 -->
+      <text x="584" y="172" font-size="10" font-weight="600" fill="#6A6F7E" letter-spacing="1.2">GAGNÉ · 9</text>
+      <rect x="580" y="184" width="128" height="60" rx="11" fill="#F2FBF5" stroke="#CBE8D6"/>
+      <rect x="596" y="200" width="74" height="8" rx="4" fill="#25324F"/>
+      <path d="M596 220l6 6 12-12" fill="none" stroke="#2E9E63" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="580" y="252" width="128" height="60" rx="11" fill="#F2FBF5" stroke="#CBE8D6"/>
+      <rect x="596" y="268" width="58" height="8" rx="4" fill="#25324F"/>
+      <path d="M596 288l6 6 12-12" fill="none" stroke="#2E9E63" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <!-- pied : relance automatique -->
+    <rect x="72" y="404" width="656" height="64" fill="#fff"/>
+    <line x1="72" y1="404" x2="728" y2="404" stroke="#E6E4DC"/>
+    <circle cx="106" cy="436" r="12" fill="#FFF1EA"/>
+    <path d="M100 436h12M107 431l5 5-5 5" stroke="#FF5A1F" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="130" y="433" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" font-weight="600" fill="#0B1020">Relance automatique envoyée</text>
+    <text x="130" y="449" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10" fill="#8A8F9C">4 devis sans réponse depuis 7 jours</text>
+  </g>
+</svg>

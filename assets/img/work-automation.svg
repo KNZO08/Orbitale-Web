@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Chaîne d'automatisation : du formulaire au devis signé, sans intervention humaine">
+  <defs>
+    <linearGradient id="aBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1E2643"/><stop offset=".75" stop-color="#0B1020"/>
+    </linearGradient>
+    <pattern id="aGrid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <path d="M26 0H0V26" fill="none" stroke="#fff" stroke-opacity=".08" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#aBg)"/>
+  <rect width="800" height="500" fill="url(#aGrid)"/>
+  <ellipse cx="400" cy="250" rx="296" ry="138" fill="none" stroke="#fff" stroke-opacity=".22" transform="rotate(-19 400 250)"/>
+
+  <!-- liaisons -->
+  <g fill="none" stroke="#41506F" stroke-width="2">
+    <path d="M212 190h44a16 16 0 0116 16v88a16 16 0 0016 16h32"/>
+    <path d="M212 330h100"/>
+    <path d="M488 310h34a16 16 0 0016-16v-72a16 16 0 0116-16h34"/>
+    <path d="M488 310h100"/>
+  </g>
+  <g fill="#FF5A1F">
+    <circle cx="288" cy="310" r="4"/><circle cx="588" cy="206" r="4"/>
+  </g>
+
+  <!-- noeud 1 : formulaire -->
+  <g>
+    <rect x="68" y="146" width="152" height="96" rx="14" fill="#000" fill-opacity=".3"/>
+    <rect x="60" y="138" width="152" height="96" rx="14" fill="#FBFBF8"/>
+    <text x="80" y="164" font-family="ui-sans-serif, system-ui, sans-serif" font-size="9" font-weight="600" fill="#8A8F9C" letter-spacing="1.2">DÉCLENCHEUR</text>
+    <text x="80" y="186" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700" fill="#0B1020">Formulaire</text>
+    <rect x="80" y="198" width="112" height="9" rx="4.5" fill="#EAE8E1"/>
+    <rect x="80" y="213" width="72" height="9" rx="4.5" fill="#EAE8E1"/>
+  </g>
+
+  <!-- noeud 2 : import -->
+  <g>
+    <rect x="68" y="286" width="152" height="96" rx="14" fill="#000" fill-opacity=".3"/>
+    <rect x="60" y="278" width="152" height="96" rx="14" fill="#FBFBF8"/>
+    <text x="80" y="304" font-family="ui-sans-serif, system-ui, sans-serif" font-size="9" font-weight="600" fill="#8A8F9C" letter-spacing="1.2">SOURCE</text>
+    <text x="80" y="326" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700" fill="#0B1020">Tableur</text>
+    <g stroke="#EAE8E1" stroke-width="9" stroke-linecap="round">
+      <line x1="84" y1="342" x2="188" y2="342"/><line x1="84" y1="358" x2="152" y2="358"/>
+    </g>
+  </g>
+
+  <!-- noeud central : moteur -->
+  <g>
+    <rect x="320" y="206" width="176" height="212" rx="16" fill="#000" fill-opacity=".34"/>
+    <rect x="312" y="198" width="176" height="212" rx="16" fill="#FF5A1F"/>
+    <text x="336" y="228" font-family="ui-sans-serif, system-ui, sans-serif" font-size="9" font-weight="700" fill="#fff" fill-opacity=".8" letter-spacing="1.4">ORBITALWEB</text>
+    <text x="336" y="254" font-family="ui-sans-serif, system-ui, sans-serif" font-size="16" font-weight="700" fill="#fff">Règles</text>
+    <g>
+      <rect x="336" y="272" width="128" height="30" rx="9" fill="#fff" fill-opacity=".18"/>
+      <rect x="350" y="283" width="66" height="8" rx="4" fill="#fff" fill-opacity=".85"/>
+      <rect x="336" y="310" width="128" height="30" rx="9" fill="#fff" fill-opacity=".18"/>
+      <rect x="350" y="321" width="90" height="8" rx="4" fill="#fff" fill-opacity=".85"/>
+      <rect x="336" y="348" width="128" height="30" rx="9" fill="#fff"/>
+      <rect x="350" y="359" width="54" height="8" rx="4" fill="#FF5A1F"/>
+      <path d="M440 358l5 5 9-9" stroke="#FF5A1F" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+
+  <!-- noeud 3 : devis -->
+  <g>
+    <rect x="604" y="146" width="152" height="96" rx="14" fill="#000" fill-opacity=".3"/>
+    <rect x="596" y="138" width="152" height="96" rx="14" fill="#FBFBF8"/>
+    <text x="616" y="164" font-family="ui-sans-serif, system-ui, sans-serif" font-size="9" font-weight="600" fill="#8A8F9C" letter-spacing="1.2">SORTIE</text>
+    <text x="616" y="186" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700" fill="#0B1020">Devis signé</text>
+    <rect x="616" y="198" width="112" height="24" rx="8" fill="#F2FBF5" stroke="#CBE8D6"/>
+    <path d="M628 210l5 5 10-10" stroke="#2E9E63" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="652" y="206" width="56" height="7" rx="3.5" fill="#8FC5A8"/>
+  </g>
+
+  <!-- noeud 4 : notification -->
+  <g>
+    <rect x="604" y="286" width="152" height="96" rx="14" fill="#000" fill-opacity=".3"/>
+    <rect x="596" y="278" width="152" height="96" rx="14" fill="#FBFBF8"/>
+    <text x="616" y="304" font-family="ui-sans-serif, system-ui, sans-serif" font-size="9" font-weight="600" fill="#8A8F9C" letter-spacing="1.2">SORTIE</text>
+    <text x="616" y="326" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700" fill="#0B1020">Alerte équipe</text>
+    <circle cx="626" cy="352" r="10" fill="#FFF1EA"/>
+    <path d="M626 347v6" stroke="#FF5A1F" stroke-width="2.2" stroke-linecap="round"/>
+    <circle cx="626" cy="357" r="1.4" fill="#FF5A1F"/>
+    <rect x="646" y="348" width="82" height="8" rx="4" fill="#EAE8E1"/>
+  </g>
+
+  <!-- bandeau bas -->
+  <g>
+    <rect x="252" y="440" width="296" height="34" rx="17" fill="#fff" fill-opacity=".1"/>
+    <circle cx="278" cy="457" r="4" fill="#FF5A1F"/>
+    <text x="294" y="462" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" font-weight="600" fill="#fff" fill-opacity=".82">11 h de saisie économisées / semaine</text>
+  </g>
+</svg>

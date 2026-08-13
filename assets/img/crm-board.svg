@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 250" role="img" aria-label="Tableau de pipeline d'un CRM sur mesure avec relances automatiques">
+  <rect width="560" height="250" rx="14" fill="#FBFBF8" stroke="#E6E4DC"/>
+  <rect x="1" y="1" width="558" height="42" rx="13" fill="#fff"/>
+  <line x1="1" y1="43" x2="559" y2="43" stroke="#E6E4DC"/>
+  <circle cx="26" cy="22" r="4" fill="#FF5A1F"/><circle cx="40" cy="22" r="4" fill="#DFDDD5"/><circle cx="54" cy="22" r="4" fill="#DFDDD5"/>
+  <text x="76" y="27" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" font-weight="700" fill="#0B1020">Pipeline</text>
+  <rect x="456" y="11" width="88" height="22" rx="11" fill="#0B1020"/>
+  <text x="472" y="26" font-family="ui-sans-serif, system-ui, sans-serif" font-size="9" font-weight="600" fill="#fff" letter-spacing=".7">+ AFFAIRE</text>
+
+  <g font-family="ui-sans-serif, system-ui, sans-serif">
+    <text x="24" y="70" font-size="9" font-weight="600" fill="#8A8F9C" letter-spacing="1.1">CONTACT</text>
+    <rect x="20" y="80" width="118" height="48" rx="10" fill="#fff" stroke="#E6E4DC"/>
+    <rect x="34" y="94" width="64" height="7" rx="3.5" fill="#25324F"/>
+    <rect x="34" y="108" width="40" height="6" rx="3" fill="#C4C7D0"/>
+    <rect x="20" y="136" width="118" height="48" rx="10" fill="#fff" stroke="#E6E4DC"/>
+    <rect x="34" y="150" width="52" height="7" rx="3.5" fill="#25324F"/>
+    <rect x="34" y="164" width="58" height="6" rx="3" fill="#C4C7D0"/>
+
+    <text x="164" y="70" font-size="9" font-weight="600" fill="#FF5A1F" letter-spacing="1.1">PROPOSITION</text>
+    <rect x="160" y="80" width="118" height="64" rx="10" fill="#FFF1EA" stroke="#FFD2BC"/>
+    <rect x="174" y="94" width="58" height="7" rx="3.5" fill="#0B1020"/>
+    <rect x="174" y="108" width="44" height="6" rx="3" fill="#D3A392"/>
+    <rect x="174" y="122" width="52" height="14" rx="7" fill="#FF5A1F"/>
+    <text x="181" y="132" font-size="8" font-weight="700" fill="#fff">$14 200</text>
+    <rect x="160" y="152" width="118" height="48" rx="10" fill="#fff" stroke="#E6E4DC"/>
+    <rect x="174" y="166" width="70" height="7" rx="3.5" fill="#25324F"/>
+    <rect x="174" y="180" width="34" height="6" rx="3" fill="#C4C7D0"/>
+
+    <text x="304" y="70" font-size="9" font-weight="600" fill="#8A8F9C" letter-spacing="1.1">NÉGOCIATION</text>
+    <rect x="300" y="80" width="118" height="48" rx="10" fill="#fff" stroke="#E6E4DC"/>
+    <rect x="314" y="94" width="60" height="7" rx="3.5" fill="#25324F"/>
+    <rect x="314" y="108" width="48" height="6" rx="3" fill="#C4C7D0"/>
+
+    <text x="444" y="70" font-size="9" font-weight="600" fill="#8A8F9C" letter-spacing="1.1">GAGNÉ</text>
+    <rect x="440" y="80" width="102" height="48" rx="10" fill="#F2FBF5" stroke="#CBE8D6"/>
+    <rect x="454" y="94" width="56" height="7" rx="3.5" fill="#25324F"/>
+    <path d="M454 112l5 5 10-10" fill="none" stroke="#2E9E63" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="440" y="136" width="102" height="48" rx="10" fill="#F2FBF5" stroke="#CBE8D6"/>
+    <rect x="454" y="150" width="42" height="7" rx="3.5" fill="#25324F"/>
+    <path d="M454 168l5 5 10-10" fill="none" stroke="#2E9E63" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <rect x="1" y="208" width="558" height="41" rx="13" fill="#fff"/>
+  <line x1="1" y1="208" x2="559" y2="208" stroke="#E6E4DC"/>
+  <circle cx="30" cy="229" r="10" fill="#FFF1EA"/>
+  <path d="M25 229h10M31 225l4 4-4 4" fill="none" stroke="#FF5A1F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="50" y="233" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10" font-weight="600" fill="#0B1020">Relance automatique · 4 devis sans réponse</text>
+</svg>

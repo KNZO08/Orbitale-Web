@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+._*
+
+# éditeurs
+.vscode/
+.idea/
+*.swp
+
+# dépendances éventuelles
+node_modules/
+
+# environnement
+.env
+.env.local

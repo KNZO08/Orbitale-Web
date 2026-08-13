@@ -1,0 +1,65 @@
+<!-- Section Tarifs retirée du site le 2026-08-14 a la demande du client.
+     Le CSS (.plans / .plan) est toujours dans style.css : recoller ce bloc
+     dans index.html juste avant la section TESTIMONIALS pour la remettre. -->
+
+<!-- ══ PRICING ══ -->
+<section class="section section--paper2" id="tarifs">
+  <div class="wrap">
+    <header class="head head--center">
+      <p class="eyebrow"><span data-i18n="price.eyebrow">Tarifs</span></p>
+      <h2 class="h2" data-i18n="price.title">Un prix fixe, décidé avant de commencer.</h2>
+      <p class="head__sub" data-i18n="price.sub">Pas de facturation à l'heure, pas de rallonge en cours de route. Si le périmètre bouge, on vous le dit avant.</p>
+    </header>
+
+    <div class="plans">
+      <article class="plan">
+        <h3 class="plan__h" data-i18n="price.p1.h">Décollage</h3>
+        <p class="plan__d" data-i18n="price.p1.d">Une première version en ligne pour tester votre marché avec de vrais utilisateurs.</p>
+        <p class="plan__price"><span data-i18n="price.from">à partir de</span> <b data-i18n="price.p1.v">4 900 €</b></p>
+        <a class="btn btn--dark btn--full" href="#contact" data-i18n="cta.quote">Demander un devis</a>
+        <ul class="plan__list">
+          <li data-i18n="price.p1.f1">Atelier de cadrage de 90 minutes</li>
+          <li data-i18n="price.p1.f2">Jusqu'à 6 écrans, maquettés puis développés</li>
+          <li data-i18n="price.p1.f3">Comptes utilisateurs et administration</li>
+          <li data-i18n="price.p1.f4">Mise en ligne et nom de domaine</li>
+          <li data-i18n="price.p1.f5">Livraison en 3 à 4 semaines</li>
+          <li data-i18n="price.p1.f6">30 jours de corrections incluses</li>
+        </ul>
+      </article>
+
+      <article class="plan plan--star">
+        <span class="plan__flag" data-i18n="price.popular">Le plus demandé</span>
+        <h3 class="plan__h" data-i18n="price.p2.h">Mise en orbite</h3>
+        <p class="plan__d" data-i18n="price.p2.d">Le produit complet, prêt à être vendu et à supporter vos premiers milliers d'utilisateurs.</p>
+        <p class="plan__price"><span data-i18n="price.from">à partir de</span> <b data-i18n="price.p2.v">12 000 €</b></p>
+        <a class="btn btn--ignite btn--full" href="#contact" data-i18n="cta.quote">Demander un devis</a>
+        <ul class="plan__list">
+          <li data-i18n="price.p2.f1">Tout ce que contient Décollage</li>
+          <li data-i18n="price.p2.f2">Application mobile iOS et Android</li>
+          <li data-i18n="price.p2.f3">Paiements et abonnements</li>
+          <li data-i18n="price.p2.f4">Automatisations et intégrations</li>
+          <li data-i18n="price.p2.f5">Reprise de vos données existantes</li>
+          <li data-i18n="price.p2.f6">Formation de vos équipes</li>
+          <li data-i18n="price.p2.f7">90 jours de suivi inclus</li>
+        </ul>
+      </article>
+
+      <article class="plan">
+        <h3 class="plan__h" data-i18n="price.p3.h">Station</h3>
+        <p class="plan__d" data-i18n="price.p3.d">Une équipe qui reste, pour les systèmes qui grandissent tous les mois.</p>
+        <p class="plan__price"><b data-i18n="price.p3.price">Sur devis</b></p>
+        <a class="btn btn--dark btn--full" href="#contact" data-i18n="cta.talk">En parler</a>
+        <ul class="plan__list">
+          <li data-i18n="price.p3.f1">Équipe dédiée au mois</li>
+          <li data-i18n="price.p3.f2">Périmètre revu chaque trimestre</li>
+          <li data-i18n="price.p3.f3">Supervision et astreinte</li>
+          <li data-i18n="price.p3.f4">Audit de sécurité</li>
+          <li data-i18n="price.p3.f5">Interlocuteur unique</li>
+        </ul>
+      </article>
+    </div>
+
+    <p class="plans__note" data-i18n="price.note">Tous les tarifs sont hors taxes. Le code source et les comptes d'hébergement vous appartiennent, dès le premier jour.</p>
+  </div>
+</section>
+
